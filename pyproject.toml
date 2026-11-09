@@ -1,0 +1,11 @@
+[project]
+name = "exam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "kagglehub>=1.0.3",
+    "notebook>=7.6.4",
+    "pandas>=3.1.1",
+]
