@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Trained model checkpoints
+checkpoints/
+
+# Downloaded datasets and pretrained models
+.cache/
