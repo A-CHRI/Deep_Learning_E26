@@ -822,6 +822,7 @@ dependencies = [
     { name = "pandas" },
     { name = "rich" },
     { name = "torch" },
+    { name = "tqdm" },
     { name = "transformers" },
 ]
 
@@ -839,6 +840,7 @@ requires-dist = [
     { name = "pandas", specifier = ">=3.1.1" },
     { name = "rich", specifier = ">=13.9.4" },
     { name = "torch", specifier = ">=2.15.0" },
+    { name = "tqdm", specifier = ">=4.67.0" },
     { name = "transformers", specifier = ">=5.24.1" },
 ]
 
